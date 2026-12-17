@@ -27,4 +27,4 @@ You can also find my work on [Google Scholar](https://scholar.google.com/citatio
 
 <small>\* denotes corresponding author</small>
 
-<small class="text-muted">Image credits (here and in the news): shrimp boats in Bayou La Batre, Alabama, by Carlton Ward Jr., <a href="https://commons.wikimedia.org/wiki/File:Bayou-la-batre-shrimp-boats.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> (cropped); bleached coral in the Florida Keys, 2023, NOAA (public domain).</small>
+<small class="text-muted">Image credits (here and in the news): shrimp boats in Bayou La Batre, Alabama, by Carlton Ward Jr., <a href="https://commons.wikimedia.org/wiki/File:Bayou-la-batre-shrimp-boats.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> (cropped); bleached coral in the Florida Keys, 2023, NOAA (public domain); loggerhead hatchling at Back Bay National Wildlife Refuge, Virginia, by Erica Ryder, U.S. Fish and Wildlife Service (public domain).</small>
