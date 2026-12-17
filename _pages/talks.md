@@ -20,6 +20,13 @@ nav_order: 3
 
 ## Oral presentations
 
+- **2027** · **Parameterizing and testing implementation of groins in CASCADE facilitates projections of developed barrier island evolution**<br>
+  Coastal Sediments 2027, Charleston, South Carolina · May 2027<br>
+  <span class="text-muted"><b>Henry H</b>, Moore LJ, Franklin B, Anarde K, Sahraei R, Murray AB, Dalyander S</span><br>
+  <em>Upcoming</em>
+- **2025** · **Human impacts on estuarine dolphins: Compliance and perceptions among tour operators**<br>
+  28th Biennial Coastal and Estuarine Research Federation (CERF) Conference, Richmond, Virginia · November 2025<br>
+  <span class="text-muted"><b>Henry H</b>, Olivas T, Gumbleton S, Beckham N, Steury TD, Willoughby J, Dunning K</span>
 - **2025** · **Modelando a mudança em ilhas barreiras: Ilha de Hatteras, EUA / Modeling barrier island change: Hatteras Island, USA**<br>
   XV Simpósio Nacional de Geomorfologia (SINAGEO), Natal, Rio Grande do Norte, Brazil · August 2025<br>
   <span class="text-muted"><b>Henry H</b></span>
@@ -55,8 +62,7 @@ nav_order: 3
 
 - **2026** · **The future of roadway access to the North Carolina Outer Banks: developing a suite of geomorphic simulations for adaptive decision making under uncertainty**<br>
   American Geophysical Union Fall Meeting, San Francisco, California · December 2026<br>
-  <span class="text-muted">Sahraei R, <b>Henry H</b>, Fiegelist A, Rachunok B, Moore LJ, Murray AB, Anarde K</span><br>
-  <em>Upcoming; presentation format pending</em>
+  <span class="text-muted">Sahraei R, <b>Henry H</b>, Fiegelist A, Rachunok B, Moore LJ, Murray AB, Anarde K</span>
 - **2026** · **The effects of large-scale roadway adaptations on barrier evolution**<br>
   39th International Conference on Coastal Engineering, Galveston, Texas · May 2026<br>
   <span class="text-muted">Sahraei R, Anarde K, Moore L, Franklin B, <b>Henry H</b>, Reide C</span>

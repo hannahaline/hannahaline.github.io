@@ -21,7 +21,7 @@ category: current research
     <dt>Collaborators</dt>
     <dd>Coastal Environmental Change Lab, UNC Chapel Hill (advisor Dr. Laura Moore)</dd>
     <dt>Status</dt>
-    <dd>In development</dd>
+    <dd>Module in development; paper in preparation for Coastal Sediments 2027</dd>
   </dl>
 </div>
 

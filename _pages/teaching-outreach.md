@@ -49,6 +49,7 @@ I care about making coastal science accessible and about building the community 
 
 ## Science communication and policy
 
+- **Science Policy Fellow, The Wildlife Society** (2026–present): contract project on Prairie Pothole Region wetland policy, presented at a TWS working session (October 2026) and to the TWS Council (November 2026)
 - **Joe Burns Memorial Wildlife Policy Intern, The Wildlife Society** (2023–2024): researched emerging conservation policy, drafted briefings and position statements, and represented TWS at coalition meetings and agency briefings
 - **Writing:** "Policy Perspectives: Informing energy policy on public lands," *The Wildlife Professional* 18(3), 2024, and ten policy news articles for The Wildlife Society (2024)
 - **Social Media Campus Representative, UNC Earth, Marine, and Environmental Sciences** (2025–present): lead the department's digital outreach with the Institute of Marine Sciences and the Environment, Ecology, and Energy Program, and supervise an undergraduate assistant

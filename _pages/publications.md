@@ -17,9 +17,13 @@ You can also find my work on [Google Scholar](https://scholar.google.com/citatio
 
 </div>
 
-## In press
+## In review
 
-- **Henry H**\*, Olivas T, Gumbleton S, Beckham N, Steury TD, Willoughby J, & Dunning K. Residency and ecological knowledge drive willingness to reduce artificial beach lighting among coastal users in Alabama. _Conservation Science and Practice_, in press.
+- **Henry H**\*, Olivas T, Gumbleton S, Beckham N, Steury TD, Willoughby JR, & Dunning K. Conservation support and variable adherence to marine mammal protections among dolphin-watching tour operators in coastal Alabama. Under review at _Human Dimensions of Wildlife_.
+
+## In preparation
+
+- **Henry H**\*, Moore LJ, Franklin B, Anarde K, Sahraei R, Murray AB, & Dalyander S. Parameterizing and testing implementation of groins in CASCADE facilitates projections of developed barrier island evolution. For _Proceedings of Coastal Sediments 2027_.
 
 <small>\* denotes corresponding author</small>
 
