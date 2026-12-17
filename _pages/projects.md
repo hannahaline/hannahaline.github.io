@@ -28,7 +28,7 @@ map: true
 document.addEventListener("DOMContentLoaded", function () {
   var sites = [
     { ll: [35.27, -75.53], kind: "current", title: "Hatteras Island, North Carolina", links: [["Chapter 1: Hindcasting and forecasting Hatteras Island", "/projects/1_hatteras_hindcast_forecast/"], ["Chapter 2: Hard structures in CASCADE (Buxton groins)", "/projects/2_groin_module/"]] },
-    { ll: [37.42, -75.70], kind: "current", title: "Virginia Coast Reserve, Virginia", links: [["Chapter 4: Shorebird nesting habitat", "/projects/3_vcr_oystercatchers/"]] },
+    { ll: [37.42, -75.70], kind: "current", title: "Virginia Coast Reserve, Virginia", links: [["Chapter 3: Shorebird nesting habitat", "/projects/3_vcr_oystercatchers/"]] },
     { ll: [30.45, -88.00], kind: "past", title: "Mobile Bay, Alabama", links: [["Marine wildlife and stakeholders on the Alabama coast", "/projects/4_alabama_marine_wildlife/"]] },
     { ll: [40.04, -105.25], kind: "past", title: "NCAR, Boulder, Colorado", links: [["Modeling coral bleaching in National Marine Sanctuaries (Bridge to GVP, 2024)", "/projects/7_ncar_coral_bleaching/"]] },
     { ll: [29.65, -82.34], kind: "past", title: "University of Florida, Gainesville", text: "Avian Behavioral Ecology and Conservation Lab, 2020–2022: 434 bioacoustic samples processed to train a machine learning model of avian communication across the U.S. and Europe" },

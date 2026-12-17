@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Shorebird nesting habitat at the Virginia Coast Reserve
-description: Chapter 4 — how barrier island change shapes American Oystercatcher nesting habitat
+description: Chapter 3 — how barrier island change shapes American Oystercatcher nesting habitat
 img: assets/img/research/vcr_card.jpg
 importance: 3
 category: current research
